@@ -1,0 +1,32 @@
+## Список реализованных типов: ##
+
+- [ ] User - ``
+- [ ] Chat - ``
+- [ ] Message - ``
+- [ ] MessageEntity - ``
+- [ ] PhotoSize - ``
+- [ ] Audio - ``
+- [ ] Document - ``
+- [ ] Sticker - ``
+- [ ] Video - ``
+- [ ] Voice - ``
+- [ ] Contact - ``
+- [ ] Location - ``
+- [ ] Venue - ``
+- [ ] UserProfilePhotos - ``
+- [ ] File - ``
+- [ ] ReplyKeyboardMarkup - ``
+- [ ] KeyboardButton - ``
+- [ ] ReplyKeyboardRemove - ``
+- [ ] InlineKeyboardMarkup - ``
+- [ ] InlineKeyboardButton - ``
+- [ ] CallbackQuery - ``
+- [ ] ForceReply - ``
+- [ ] ChatMember - ``
+- [ ] ResponseParameters - ``
+- [ ] InputFile - ``
+- [ ] Sending files - ``
+- [ ] Inline mode objects - ``
+- [ ] Available methods - ``
+- [ ] Updating messages - ``
+- [ ] Inline mode - ``

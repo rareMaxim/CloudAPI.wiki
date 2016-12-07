@@ -30,3 +30,29 @@
 - [ ] Available methods - ``
 - [ ] Updating messages - ``
 - [ ] Inline mode - ``
+
+## Список реализованных методов##
+- [x] getMe
+- [x] sendMessage
+- [ ] Formatting options
+- [ ] forwardMessage
+- [x] sendPhoto
+- [x] sendAudio
+- [x] sendDocument
+- [x] sendSticker
+- [x] sendVideo
+- [x] sendVoice
+- [x] sendLocation
+- [x] sendVenue
+- [x] sendContact
+- [x] sendChatAction
+- [ ] getUserProfilePhotos
+- [ ] getFile
+- [ ] kickChatMember
+- [ ] leaveChat
+- [ ] unbanChatMember
+- [ ] getChat
+- [ ] getChatAdministrators
+- [ ] getChatMembersCount
+- [ ] getChatMember
+- [ ] answerCallbackQuery

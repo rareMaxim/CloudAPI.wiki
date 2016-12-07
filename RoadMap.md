@@ -1,28 +1,28 @@
 ## Список реализованных типов: ##
 
-- [ ] User - ``
-- [ ] Chat - ``
-- [ ] Message - ``
-- [ ] MessageEntity - ``
-- [ ] PhotoSize - ``
-- [ ] Audio - ``
-- [ ] Document - ``
-- [ ] Sticker - ``
-- [ ] Video - ``
-- [ ] Voice - ``
-- [ ] Contact - ``
-- [ ] Location - ``
-- [ ] Venue - ``
-- [ ] UserProfilePhotos - ``
-- [ ] File - ``
-- [ ] ReplyKeyboardMarkup - ``
-- [ ] KeyboardButton - ``
+- [x] User - `TtgUser`
+- [x] Chat - `TtgChat`
+- [x] Message - `TtgMessage`
+- [x] MessageEntity - `TtgMessageEntity`
+- [x] PhotoSize - `TtgPhotoSize`
+- [x] Audio - `TtgAudio`
+- [x] Document - `TtgDocument`
+- [x] Sticker - `TtgSticker`
+- [x] Video - `TtgVideo`
+- [x] Voice - `TtgVoice`
+- [x] Contact - `TtgContact`
+- [x] Location - `TtgLocation`
+- [x] Venue - `TtgVenue`
+- [x] UserProfilePhotos - `TtgUserProfilePhotos`
+- [x] File - `TtgFile`
+- [x] ReplyKeyboardMarkup - `TtgReplyKeyboardMarkup`
+- [x] KeyboardButton - `TtgKeyboardButton`
 - [ ] ReplyKeyboardRemove - ``
-- [ ] InlineKeyboardMarkup - ``
-- [ ] InlineKeyboardButton - ``
+- [x] InlineKeyboardMarkup - `TtgInlineKeyboardMarkup`
+- [x] InlineKeyboardButton - `TtgInlineKeyboardButton`
 - [ ] CallbackQuery - ``
-- [ ] ForceReply - ``
-- [ ] ChatMember - ``
+- [x] ForceReply - `TtgForceReply`
+- [x] ChatMember - `TtgChatMember`
 - [ ] ResponseParameters - ``
 - [ ] InputFile - ``
 - [ ] Sending files - ``

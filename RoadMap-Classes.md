@@ -1,22 +1,22 @@
 ## Список реализованных типов: ##
 
-- [x] Update - `TtgUpdate`
-- [ ] WebhookInfo - `TtgWebhookInfo`
-- [x] User - `TtgUser`
-- [x] Chat - `TtgChat`
-- [x] Message - `TtgMessage`
-- [x] MessageEntity - `TtgMessageEntity`
-- [x] PhotoSize - `TtgPhotoSize`
-- [x] Audio - `TtgAudio`
-- [x] Document - `TtgDocument`
-- [x] Sticker - `TtgSticker`
-- [x] Video - `TtgVideo`
-- [x] Voice - `TtgVoice`
-- [x] Contact - `TtgContact`
-- [x] Location - `TtgLocation`
-- [x] Venue - `TtgVenue`
-- [x] UserProfilePhotos - `TtgUserProfilePhotos`
-- [x] File - `TtgFile`
+- [x] Update - `TtgUpdate` - 20161208
+- [x] WebhookInfo - `TtgWebhookInfo` - 20161208
+- [x] User - `TtgUser` - 20161208
+- [x] Chat - `TtgChat` - 20161208
+- [x] Message - `TtgMessage` - 20161208
+- [x] MessageEntity - `TtgMessageEntity` - 20161208
+- [x] PhotoSize - `TtgPhotoSize` - 20161208
+- [x] Audio - `TtgAudio` - 20161208
+- [x] Document - `TtgDocument` - 20161208
+- [x] Sticker - `TtgSticker` - 20161208
+- [x] Video - `TtgVideo` - 20161208
+- [x] Voice - `TtgVoice` - 20161208
+- [x] Contact - `TtgContact` - 20161208
+- [x] Location - `TtgLocation` - 20161208
+- [x] Venue - `TtgVenue` - 20161208
+- [x] UserProfilePhotos - `TtgUserProfilePhotos` - 20161208
+- [x] File - `TtgFile` - 20161208
 - [x] ReplyKeyboardMarkup - `TtgReplyKeyboardMarkup`
 - [x] KeyboardButton - `TtgKeyboardButton`
 - [ ] ReplyKeyboardRemove - ``

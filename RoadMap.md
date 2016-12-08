@@ -1,5 +1,7 @@
 ## Список реализованных типов: ##
 
+- [x] Update - `TtgUpdate`
+- [ ] WebhookInfo - `TtgWebhookInfo`
 - [x] User - `TtgUser`
 - [x] Chat - `TtgChat`
 - [x] Message - `TtgMessage`
@@ -32,6 +34,10 @@
 - [ ] Inline mode - ``
 
 ## Список реализованных методов##
+- [x] getUpdates
+- [x] setWebhook
+- [ ] deleteWebhook
+- [ ] getWebhookInfo
 - [x] getMe
 - [x] sendMessage
 - [ ] Formatting options

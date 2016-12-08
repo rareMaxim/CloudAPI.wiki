@@ -34,14 +34,15 @@
 - [x] getChatMember - 20161208
 
 ### Обновление сообщений ###
-- [ ] editMessageText
-- [ ] editMessageCaption
-- [ ] editMessageReplyMarkup
+- [x] editMessageText - 20161208
+- [x] editMessageCaption - 20161208
+- [x] editMessageReplyMarkup - 20161208
 
 ### Инлайн-методы ###
-- [ ] answerCallbackQuery
-- [ ] answerInlineQuery
+- [x] answerCallbackQuery - 20161208
+- [x] answerInlineQuery - 20161208
+
 ## Игры ##
-- [ ] sendGame
-- [ ] setGameScore
-- [ ] getGameHighScores
+- [x] sendGame - 20161208
+- [x] setGameScore - 20161208
+- [x] getGameHighScores - 20161208

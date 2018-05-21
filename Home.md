@@ -1,5 +1,10 @@
-Welcome to the TelegAPI wiki!
-* [Мечты о будущем](https://github.com/ms301/TelegAPI/wiki/RoadMap)
-* Примеры
+# Welcome to the TelegAPI wiki!
 
-Документация Bot Api: https://core.telegram.org/bots/api
+Telegram Bot API Documentation: https://core.telegram.org/bots/api
+## Source
+* [How to setup](https://github.com/ms301/TelegAPI/wiki/Install)
+
+# Добро пожаловать на вики-страницу TelegAPI!
+Документация Telegram Bot API: https://core.telegram.org/bots/api
+## Содержание
+* [Установка](https://github.com/ms301/TelegAPI/wiki/Install)
